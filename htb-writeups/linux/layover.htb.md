@@ -16,7 +16,7 @@ Privilege escalation proceeds in two steps. As `www-data`, the Craft CMS `.env` 
 **Chain:**&#x20;
 
 ```
-TODO
+RDP > Wi-Fi sniff > HTTP creds > ligolo-ng pivot > Craft CMS > Twig SSTI (CVE-2026-31857) > www-data > .env > MySQL > decryptByKey() > password reuse > aporter > CUPS (CVE-2026-34990) > root
 ```
 
 ***
